@@ -17,7 +17,7 @@ A Google Colab project that answers questions from text notes and retrieves rele
 
 ## How to Run
 
-1. Open `RAG_PDF_Assistant.ipynb` in Google Colab.
+1. Open `RAG_Assistant.ipynb` in Google Colab.
 2. Run the cells in order. The notebook creates the sample text notes and downloads the models on the first run. It runs without an OpenAI API key.
 3. To ask about the notes, change the question passed to `ask_question(...)` and run the test cell.
 4. To search slides, upload your own `.pptx` file to Colab and copy its path into `pptx_path`. Run the extraction and indexing cells, then edit the `questions` list and run the search cell.
