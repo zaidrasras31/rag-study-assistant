@@ -20,7 +20,7 @@ I used networking material for my tests. You can try the PowerPoint search with 
 
 ## How to Run It
 
-1. Open `RAG_PDF_Assistant.ipynb` in Google Colab.
+1. Open `RAG_Assistant.ipynb` in Google Colab.
 2. Run the cells in order. The first section creates the sample notes and loads the models. The first run downloads the model weights.
 3. For text question answering, edit the question passed to `ask_question(...)`. Check the answer and the retrieved passages.
 4. For PowerPoint search, upload a `.pptx` file to Colab, copy its path, and set `pptx_path` in the notebook. Run the extraction and indexing cells, then edit the `questions` list to test your presentation.
